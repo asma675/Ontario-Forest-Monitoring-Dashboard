@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ontario Forest Monitoring Dashboard (Student Project)</title>
+  <meta name="description" content="A lightweight GIS-style dashboard that demonstrates data validation, spatial thinking, trend summaries, and reporting outputs." />
+  <link rel="preconnect" href="https://unpkg.com" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/favicon.svg" alt="" class="logo" />
+      <div>
+        <div class="title">Ontario Forest Monitoring Dashboard</div>
+        <div class="subtitle">GIS-style data + trends + evidence exports (student portfolio)</div>
+      </div>
+    </div>
+    <div class="pill">Local • No build tools • Works offline after first load</div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero card">
+      <div>
+        <h1>Forest indicators at a glance</h1>
+        <p>
+          This mini dashboard simulates how a monitoring team could review structured regional indicators,
+          spot data issues, compare year-over-year changes, and export a clean summary for reporting.
+          <span class="muted">(Boundaries and numbers are illustrative.)</span>
+        </p>
+        <div class="chips">
+          <span class="chip">Leaflet map</span>
+          <span class="chip">Chart.js trends</span>
+          <span class="chip">Data validation</span>
+          <span class="chip">CSV export</span>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="control">
+          <label for="regionSelect">Region</label>
+          <select id="regionSelect"></select>
+        </div>
+        <div class="control">
+          <label for="yearSelect">Year</label>
+          <select id="yearSelect"></select>
+        </div>
+        <div class="control">
+          <label for="riskSelect">Risk</label>
+          <select id="riskSelect">
+            <option value="ALL">All</option>
+            <option value="1">Low</option>
+            <option value="2">Moderate</option>
+            <option value="3">Elevated</option>
+            <option value="4">High</option>
+          </select>
+        </div>
+
+        <div class="btnrow">
+          <button class="btn" id="exportCsvBtn">Export summary CSV</button>
+          <button class="btn ghost" id="resetBtn">Reset</button>
+        </div>
+
+        <div class="small muted">Tip: click a region on the map to filter.</div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2 class="h2">Summary</h2>
+        <div class="stats">
+          <div class="stat">
+            <div class="k">Records (filtered)</div>
+            <div class="v" id="statCount">—</div>
+          </div>
+          <div class="stat">
+            <div class="k">Avg risk</div>
+            <div class="v" id="statAvgRisk">—</div>
+          </div>
+          <div class="stat">
+            <div class="k">Review flag</div>
+            <div class="v" id="statFlag">—</div>
+            <div class="hint">Example: avg risk ≥ 3 triggers review</div>
+          </div>
+          <div class="stat">
+            <div class="k">Data issues</div>
+            <div class="v" id="statIssues">—</div>
+            <div class="hint">Missing/invalid fields detected</div>
+          </div>
+        </div>
+
+        <div class="callout" id="issuesBox" style="display:none;">
+          <div class="callout-title">Validation notes</div>
+          <ul class="callout-list" id="issuesList"></ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="h2">Risk trend</h2>
+        <canvas id="trendChart" height="140"></canvas>
+        <div class="small muted">Average riskScore over time for the selected region (or all regions).</div>
+      </div>
+
+      <div class="card mapcard">
+        <div class="maphead">
+          <h2 class="h2">Map</h2>
+          <div class="legend">
+            <span><i class="dot r1"></i> Low</span>
+            <span><i class="dot r2"></i> Moderate</span>
+            <span><i class="dot r3"></i> Elevated</span>
+            <span><i class="dot r4"></i> High</span>
+          </div>
+        </div>
+        <div id="map"></div>
+      </div>
+
+      <div class="card">
+        <h2 class="h2">Records</h2>
+        <div class="tablewrap">
+          <table class="table" id="dataTable">
+            <thead>
+              <tr>
+                <th>Region</th>
+                <th>Year</th>
+                <th>Tree Density</th>
+                <th>Carbon</th>
+                <th>Drought</th>
+                <th>Pest</th>
+                <th>Risk</th>
+                <th>Validation</th>
+              </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+          </table>
+        </div>
+        <div class="small muted">Rows with issues are highlighted. This mirrors real-world QA before analysis.</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>Built by Asma Ahmed • Student portfolio project</div>
+      <div class="muted">OPS-ready focus: accuracy, documentation, and clear reporting outputs.</div>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>

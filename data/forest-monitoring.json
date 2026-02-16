@@ -1,0 +1,142 @@
+[
+  {
+    "region": "Algoma",
+    "year": 2022,
+    "treeDensityIndex": 67,
+    "carbonIndex": 70,
+    "droughtIndex": 19,
+    "pestPressureIndex": 8,
+    "riskScore": 1,
+    "notes": ""
+  },
+  {
+    "region": "Algoma",
+    "year": 2023,
+    "treeDensityIndex": 65,
+    "carbonIndex": 69,
+    "droughtIndex": 43,
+    "pestPressureIndex": 7,
+    "riskScore": 1,
+    "notes": null
+  },
+  {
+    "region": "Algoma",
+    "year": 2024,
+    "treeDensityIndex": 61,
+    "carbonIndex": 75,
+    "droughtIndex": 35,
+    "pestPressureIndex": 31,
+    "riskScore": 1,
+    "notes": ""
+  },
+  {
+    "region": "Algoma",
+    "year": 2025,
+    "treeDensityIndex": 70,
+    "carbonIndex": 67,
+    "droughtIndex": 23,
+    "pestPressureIndex": 32,
+    "riskScore": 1,
+    "notes": ""
+  },
+  {
+    "region": "Sudbury",
+    "year": 2022,
+    "treeDensityIndex": 59,
+    "carbonIndex": 67,
+    "droughtIndex": 26,
+    "pestPressureIndex": 23,
+    "riskScore": 1,
+    "notes": ""
+  },
+  {
+    "region": "Sudbury",
+    "year": 2023,
+    "treeDensityIndex": 55,
+    "carbonIndex": 60,
+    "droughtIndex": 49,
+    "pestPressureIndex": 24,
+    "riskScore": 2,
+    "notes": ""
+  },
+  {
+    "region": "Sudbury",
+    "year": 2024,
+    "treeDensityIndex": 63,
+    "carbonIndex": 64,
+    "droughtIndex": 54,
+    "pestPressureIndex": 18,
+    "riskScore": 2,
+    "notes": ""
+  },
+  {
+    "region": "Sudbury",
+    "year": 2025,
+    "treeDensityIndex": 52,
+    "carbonIndex": 60,
+    "droughtIndex": 40,
+    "pestPressureIndex": 23,
+    "riskScore": 2,
+    "notes": ""
+  },
+  {
+    "region": "Sault Ste. Marie",
+    "year": 2022,
+    "treeDensityIndex": 61,
+    "carbonIndex": 65,
+    "droughtIndex": 25,
+    "pestPressureIndex": 9,
+    "riskScore": 1,
+    "notes": ""
+  },
+  {
+    "region": "Sault Ste. Marie",
+    "year": 2023,
+    "treeDensityIndex": 63,
+    "carbonIndex": 70,
+    "droughtIndex": 35,
+    "pestPressureIndex": 28,
+    "riskScore": 1,
+    "notes": ""
+  },
+  {
+    "region": "Sault Ste. Marie",
+    "year": 2024,
+    "treeDensityIndex": 69,
+    "carbonIndex": 56,
+    "droughtIndex": 34,
+    "pestPressureIndex": 35,
+    "riskScore": 1,
+    "notes": null
+  },
+  {
+    "region": "Sault Ste. Marie",
+    "year": 2025,
+    "treeDensityIndex": 70,
+    "carbonIndex": 77,
+    "droughtIndex": 43,
+    "pestPressureIndex": 33,
+    "riskScore": 1,
+    "notes": ""
+  },
+  {
+    "region": "Algoma",
+    "year": 2025,
+    "treeDensityIndex": null,
+    "carbonIndex": 62.2,
+    "droughtIndex": 51.0,
+    "pestPressureIndex": 22.0,
+    "riskScore": 3,
+    "notes": "Missing density value to test validation"
+  },
+  {
+    "region": "Sudbury",
+    "year": 2024,
+    "treeDensityIndex": 68.0,
+    "carbonIndex": "70",
+    "droughtIndex": 40.0,
+    "pestPressureIndex": 18.0,
+    "riskScore": 2,
+    "notes": "Carbon is a string to test validation"
+  }
+]
