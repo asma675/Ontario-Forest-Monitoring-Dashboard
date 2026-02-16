@@ -57,7 +57,7 @@ ontario-forest-monitoring-dashboard/
 
 ---
 
-## 2-minute interview walkthrough (script)
+## Interview Walkthrough
 1. “I load a structured dataset (region/year indicators) and a GeoJSON region layer.”
 2. “I validate data first and highlight anything missing or typed incorrectly.”
 3. “I summarize risk + show a trend line over time.”
